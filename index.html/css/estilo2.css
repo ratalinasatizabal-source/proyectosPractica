@@ -1,0 +1,130 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FDFBF7;
+    color: black;
+}
+header {
+    background-color: #7A9E9F;
+    color: #C0C0C0;
+    padding: 5px;}
+
+header input[type="text"] {
+  float: right;
+  margin-left: 0; 
+  border:30px color black;
+    border-radius: 3px;
+    padding: 3px; 
+    width: 200px;
+    text-align: end;
+}
+
+header nav a {
+    font-family: arial;
+    position: relative;
+    cursor: pointer;
+    color: #C0C0C0;
+    text-decoration: none;
+    margin: 15px;
+}
+
+a:hover {
+    color: black;
+}
+
+section {
+    background-color: #EFE1C6;
+    margin: 20px;
+    padding: 20px;
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow:2px 2px 0 rgba(0,0,0,0.2), 4px 4px 0 rgba(0,0,0,0.2), 6px 6px 0 rgba(0,0,0,0.2);
+}
+section h2 {
+    font-family: arial; 
+}
+img {
+    padding: 20px;
+    margin: 10px;
+    border-radius: 30px;
+}
+.Tipos {
+    font-family: arial;
+    position: absolute;
+    top: 130px;
+    right: 25px;
+    margin-left: 20px;
+    width: 600px;
+    height: 0;
+    background-color: #EFE1C6;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow:2px 2px 0 rgba(0,0,0,0.2), 4px 4px 0 rgba(0,0,0,0.2), 6px 6px 0 rgba(0,0,0,0.2);
+}
+.Tipos h2 {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.cita-container {
+  position: absolute;
+  top: 800px;
+  right: 100px;
+  margin-left: 20px;
+  width: 400px;
+  background: #EFE1C6;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow:2px 2px 0 rgba(0,0,0,0.2), 4px 4px 0 rgba(0,0,0,0.2), 6px 6px 0 rgba(0,0,0,0.2);
+}
+
+.cita-container h2 {
+    font-family: arial;
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: black;
+  text-align: center;
+}
+
+.cita-form {
+  display: flex;
+  flex-direction: column; 
+  gap: 10px;
+}
+
+.cita-form label {
+  font-size: 14px;
+  font-weight: bold;
+  font-family: arial;
+}
+
+.cita-form input,
+.cita-form textarea {
+  width: 100%;
+  padding: 5px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.cita-form textarea {
+  resize: none;
+}
+
+.cita-form button {
+  padding: 10px;
+  background: #7A9E9F;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cita-form button:hover {
+  background: #557575;
+}
+footer {
+    background-color: #7A9E9F;
+    text-align: center;
+    padding: 10px;
+}

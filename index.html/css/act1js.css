@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url("../fotos/pi.webp");
+  background-size:1550px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+section {
+  background: #fff;
+  padding: 25px 40px;
+  border-radius: 12px;
+  box-shadow: 5px 5px 10px gray;
+  text-align: center;
+  max-width: 500px;
+}
+
+h1 {
+  color: black;
+  font-family:'Times New Roman';
+}
+
+p {
+  color: #555;
+}
+
+.pi-value {
+  font-size: 28px;
+  font-weight: bold;
+  color: red; 
+}
